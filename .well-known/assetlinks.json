@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.html_ramu.twa",
+        "sha256_cert_fingerprints": ["FB:34:97:76:82:A4:51:36:22:1D:6F:09:14:D1:F6:36:CB:AF:86:71:A1:B9:AD:15:50:1D:32:94:72:FC:BF:E3"]
+      }
+    }]
